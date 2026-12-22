@@ -21,7 +21,3 @@ I am an undergraduate Physics student with an interest in scientific research, e
 - Spanish — Native
 - English — Advanced
 - Portuguese — Basic
-
-## Curriculum Vitae
-
-[View / Download my Academic CV
